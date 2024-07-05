@@ -16,8 +16,8 @@ srcML is a foundational library used for parsing the code in the tool.
 1. Open Terminal and run `cd ~/Desktop` (Or navigate to your desired directory).
 2. Run `mkdir macOS_installation_scripts`.
 3. Run `cd macOS_installation_scripts`.
-4. Run `curl -OL https://github.com/devuxd/active-doc-client/releases/download/ActiveLLM/macOS_installation_scripts.zip`. This command downloads the installer scripts.
-5. Run `unzip macOS_installation_scripts.zip`
+4. Run `curl -OL https://github.com/ourcodeinc/ActiveDocumentation-webapp/releases/download/v0.0.1/ActiveDocumentation-macOS_installation_scripts.zip`. This command downloads the installer scripts.
+5. Run `unzip ActiveDocumentation-macOS_installation_scripts.zip`
 
 #### 1. Install Homebrew if not installed.
 
@@ -54,7 +54,7 @@ srcML is a foundational library used for parsing the code in the tool.
 
 #### Download and install srcML.
 
-1. Download the installer for Windows: [32bit](https://github.com/devuxd/active-doc-client/releases/download/ActiveLLM/srcML-Win.exe) or [64bit](https://github.com/devuxd/active-doc-client/releases/download/ActiveLLM/srcML-Win-64.exe).
+1. Download the installer for Windows: [32bit](https://github.com/ourcodeinc/ActiveDocumentation-webapp/releases/download/v0.0.1/srcML-Win.exe) or [64bit](https://github.com/ourcodeinc/ActiveDocumentation-webapp/releases/download/v0.0.1/srcML-Win-64.exe).
 2. Open the installation wizard to install srcML:
 * Windows may block opening the wizard. Click on "More info" and then click on "Run anyway".
 * Click on "Next", then "I Agree"
@@ -158,11 +158,11 @@ To install the VS Code extension:
 1. Open your desired java projects in the IDE (IntelliJ or VS Code).
 * Make sure only **ONE** project is open in the IDE.
 * If more projects are open, close all and re-open one project.
-2. Download [`spmf.jar`](https://github.com/devuxd/active-doc-client/releases/download/ActiveLLM/spmf.jar).
+2. [Download `spmf.jar`](https://github.com/ourcodeinc/ActiveDocumentation-webapp/releases/download/v0.0.1/spmf.jar).
 * This file is a library which is essential for the process of extracting design rules from the codebase. 
 3. Copy `spmf.jar` to the **root directory of the project**. 
 * Note: `spmf.jar` should be added for all java projects you wish to work on.
-4. Download the [zipped package](https://github.com/devuxd/active-doc-client/releases/download/ActiveLLM/ActiveDoc-LLM-logged.zip) for the web-app.
+4. Download the [zipped package](https://github.com/ourcodeinc/ActiveDocumentation-webapp/releases/download/v0.0.1/ActiveDocumentation-webapp.zip) for the web-app.
 5. Unzip the package.
 6. Open `index.html` in the browser (preferably Chrome).
 * If the web-app doesn't respond, refresh the web-app.
