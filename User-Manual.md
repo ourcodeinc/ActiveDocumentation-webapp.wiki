@@ -146,7 +146,7 @@ To install the VS Code extension:
 
 1. Update your IDE to the recent version as instructed on the [official website](https://learn.microsoft.com/en-us/visualstudio/install/update-visual-studio?view=vs-2022).
 * You can check to see if an update is available by choosing "Help" from the menu bar, and then choosing "Check for Updates".
-1. Download [activedoc-0.0.3.vsix](https://github.com/devuxd/ActiveDocumentation-VSCode/releases/download/ActiveLLM/activedoc-0.0.3.vsix).
+1. Download [activedoc-0.0.3.vsix](https://github.com/ourcodeinc/ActiveDocumentation-VSCode/releases/download/v0.0.1/activedoc-0.0.3.vsix).
 2. Open VS Code.
 3. Go to the Extensions view by clicking on the square icon on the sidebar or pressing Ctrl+Shift+X.
 4. Click on the "..." menu at the top of the Extensions view and select "Install from VSIX...".
