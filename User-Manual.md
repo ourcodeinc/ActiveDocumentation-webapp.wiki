@@ -134,7 +134,7 @@ ActiveDocumentation is implemented for two IDEs; IntelliJ and Visual Studio (VS 
 
 ## IntelliJ IDE
 
-1. Download [ActiveDocumentationPlugin.zip](https://github.com/devuxd/ActiveDocumentation/releases/download/ActiveLLM/ActiveDocumentationPlugin.zip).
+1. Download [ActiveDocumentationPlugin.zip](https://github.com/ourcodeinc/ActiveDocumentation-IntelliJ/releases/download/v0.0.1/ActiveDocumentationPlugin.zip).
 
 * `ActiveDocumentationPlugin.zip` is the plugin file (Do NOT unzip the file).
 
