@@ -16,39 +16,22 @@ srcML is a foundational library used for parsing the code in the tool.
 1. Open Terminal and run `cd ~/Desktop` (Or navigate to your desired directory).
 2. Run `mkdir macOS_installation_scripts`.
 3. Run `cd macOS_installation_scripts`.
-4. Run `curl -OL https://github.com/ourcodeinc/ActiveDocumentation-webapp/releases/download/v0.0.1/ActiveDocumentation-macOS_installation_scripts.zip`. This command downloads the installer scripts.
+4. Run the following command which downloads the installer scripts.
+```bash
+curl -OL https://github.com/ourcodeinc/ActiveDocumentation-webapp/releases/download/v0.0.1/ActiveDocumentation-macOS_installation_scripts.zip
+```
 5. Run `unzip ActiveDocumentation-macOS_installation_scripts.zip`
 
-#### 1. Install Homebrew if not installed.
+#### Run the scripts one by one and in order. Check for messages and errors.
 
-1. Run `./1_install_homebrew.sh`
-2. Check for messages and errors.
-3. Close your terminal and reopen it.
-
-#### 2. Create `/usr/local/lib/` and `/usr/local/bin/` directories if they do not exists.
-
-1. Run `cd ~/Desktop/macOS_installation_scripts`
-2. Run `./2_create_directories.sh`
-3. Check for messages and errors.
-4. Close your terminal and reopen it.
-
-#### 3. Install the required packages:
-
-1. Run `cd ~/Desktop/macOS_installation_scripts`
-2. Run `./3_install_libraries.sh`
-3. Check for messages and errors.
-
-#### 4. Install srcML.
-
-1. Run `./4_install_srcml.sh`
-2. check for messages and errors.
-3. Close your terminal and reopen it.
-
-#### 5. Check if srcML is installed correctly.
-
-1. Run `cd ~/Desktop/macOS_installation_scripts`
-2. Run `./5_test_srcml.sh`
-3. check for messages and errors.
+1. Run `./1_install_homebrew.sh` (This script installs Homebrew if not installed.)
+* If you closed and reopen the terminal, run `cd ~/Desktop/macOS_installation_scripts`
+2. Run `./2_create_directories.sh` (This script creates `/usr/local/lib/` and `/usr/local/bin/` directories if they do not exists.)
+* If you closed and reopen the terminal, run `cd ~/Desktop/macOS_installation_scripts`
+3. Run `./3_install_libraries.sh` (This script installs 3 packages; antlr2, boost, cmake)
+4. Run `./4_install_srcml.sh` (This script installs srcML.)
+* If you closed and reopen the terminal, run `cd ~/Desktop/macOS_installation_scripts`
+5. Run `./5_test_srcml.sh` (This scripts tests if srcML is installed correctly.)
 
 ## Windows
 
