@@ -25,12 +25,12 @@ curl -OL https://github.com/ourcodeinc/ActiveDocumentation-webapp/releases/downl
 #### Run the scripts one by one and in order. Check for messages and errors.
 
 1. Run `./1_install_homebrew.sh` (This script installs Homebrew if not installed.)
-* If you closed and reopen the terminal, run `cd ~/Desktop/macOS_installation_scripts`
+* If you closed and reopened the terminal, run `cd ~/Desktop/macOS_installation_scripts`
 2. Run `./2_create_directories.sh` (This script creates `/usr/local/lib/` and `/usr/local/bin/` directories if they do not exists.)
-* If you closed and reopen the terminal, run `cd ~/Desktop/macOS_installation_scripts`
+* If you closed and reopened the terminal, run `cd ~/Desktop/macOS_installation_scripts`
 3. Run `./3_install_libraries.sh` (This script installs 3 packages; antlr2, boost, cmake)
 4. Run `./4_install_srcml.sh` (This script installs srcML.)
-* If you closed and reopen the terminal, run `cd ~/Desktop/macOS_installation_scripts`
+* If you closed and reopened the terminal, run `cd ~/Desktop/macOS_installation_scripts`
 5. Run `./5_test_srcml.sh` (This scripts tests if srcML is installed correctly.)
 
 ## Windows
