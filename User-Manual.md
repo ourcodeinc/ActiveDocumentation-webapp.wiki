@@ -117,7 +117,7 @@ ActiveDocumentation is implemented for two IDEs; IntelliJ and Visual Studio Code
 
 * `ActiveDocumentationPlugin.zip` is the plugin file (Do NOT unzip the file).
 
-2. Install ActiveDocumentationPlugin.zip as [instructed in the official website](https://www.jetbrains.com/help/idea/managing-plugins.html#install_plugin_from_disk).
+2. Install ActiveDocumentationPlugin.zip as instructed in the official website: [Install plugin from disk](https://www.jetbrains.com/help/idea/managing-plugins.html#install_plugin_from_disk).
 
 ## VS Code
 
