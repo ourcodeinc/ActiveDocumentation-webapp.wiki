@@ -1,8 +1,8 @@
 Thank you for your interest in contributing to our React project! This guide will walk you through the process of making contributions via pull requests (PRs) and ensuring your code adheres to our coding standards. You can refer to [this article](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork) on how to make a pull request.
 
 ### Setting up the project
-
-1. Clone the forked project on your system using `git clone`.
+1. Fork https://github.com/ourcodeinc/ActiveDocumentation-webapp repository (Refer to [this article](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) on how to fork a repository).
+1. Clone the forked project on your system.
 2. Navigate to the cloned directory.
 3. Install the dependencies by running `npm install`
 4. To start the Project, depending on your operating system, run one of the following commands (See [package.json](https://github.com/ourcodeinc/ActiveDocumentation-webapp/blob/main/package.json#L52) for the details):
