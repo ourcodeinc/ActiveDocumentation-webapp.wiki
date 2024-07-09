@@ -109,7 +109,7 @@ The output would look like this:
 
 # 2. Installing the plugin
 
-ActiveDocumentation is implemented for two IDEs; IntelliJ and Visual Studio (VS Code).
+ActiveDocumentation is implemented for two IDEs; IntelliJ and Visual Studio Code (VS Code).
 
 ## IntelliJ IDE
 
@@ -119,18 +119,19 @@ ActiveDocumentation is implemented for two IDEs; IntelliJ and Visual Studio (VS 
 
 2. Install ActiveDocumentationPlugin.zip as [instructed in the official website](https://www.jetbrains.com/help/idea/managing-plugins.html#install_plugin_from_disk).
 
-## Visual Studio
+## VS Code
 
 To install the VS Code extension:
 
-1. Update your IDE to the recent version as instructed on the [official website](https://learn.microsoft.com/en-us/visualstudio/install/update-visual-studio?view=vs-2022).
-* You can check to see if an update is available by choosing "Help" from the menu bar, and then choosing "Check for Updates".
-1. Download [activedoc-0.0.3.vsix](https://github.com/ourcodeinc/ActiveDocumentation-VSCode/releases/download/v0.0.1/activedoc-0.0.3.vsix).
-2. Open VS Code.
-3. Go to the Extensions view by clicking on the square icon on the sidebar or pressing Ctrl+Shift+X.
-4. Click on the "..." menu at the top of the Extensions view and select "Install from VSIX...".
-5. Navigate to the `activedoc-0.0.3.vsix` file, select it, and click "Open".
-6. Watch for messages from the IDE in the bottom left corner indicating the successful installation.
+1. Update your IDE to the [recent version](https://code.visualstudio.com/docs/setup/setup-overview#_update-cadence).
+* In Linux and Windows, you can check to see if an update is available by choosing "Help" from the menu bar, and then choosing "Check for Updates".
+* In macOS, you can check to see if an update is available by choosing "Code" from the menu bar, and then choosing "Check for Updates".
+2. Download [activedoc-0.0.3.vsix](https://github.com/ourcodeinc/ActiveDocumentation-VSCode/releases/download/v0.0.1/activedoc-0.0.3.vsix).
+3. Open VS Code.
+4. Go to the Extensions view by clicking on the square icon on the sidebar or pressing Ctrl+Shift+X for Linux and Windows or Command+Shift+X in macOS.
+5. Click on the "..." menu at the top of the Extensions view and select "Install from VSIX...".
+6. Navigate to the `activedoc-0.0.3.vsix` file, select it, and click "Open".
+7. Watch for messages from the IDE in the bottom right corner indicating the successful installation.
 
 # 3. Running the tool
 
