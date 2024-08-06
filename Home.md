@@ -18,6 +18,14 @@ The web app is built using the React framework. It handles all computations and 
 
 ActiveDocumentation translates the codebase into XML format using the [srcML library](https://www.srcml.org/). Design rules can be expressed as XPath queries based on srcML tags.
 
+ActiveDocumentation explains WHEN and HOW the rules should apply:
+- **Quantifier queries** specify **WHEN** the rule should apply.
+- **Constraint queries** specify **HOW** the rule should apply.
+
+ActiveDocumentation compares the results of these queries to identify:
+- **Example snippets**: Locations in the code where the rule is followed.
+- **Violated snippets**: Locations in the code where the rule should have been followed but wasn't.
+
 ## Design Decisions
 
 Documented design decisions, including design rules and other information, are stored in a file named `ruleTable.json`. This file is located in the root directory of each project. Each design decision is a JSON object with the following properties:
