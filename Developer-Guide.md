@@ -1,5 +1,18 @@
 Thank you for your interest in contributing to our project! In our project, contributions are made through pull requests. You can refer to [this article](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork) on how to make a pull request.
 
+### Setting up the environment
+
+1. Install srcML as instructed [here](https://github.com/ourcodeinc/ActiveDocumentation-webapp/wiki/User-Manual#1-installing-srcml)
+2. Install the IDE plugin as instructed [here](https://github.com/ourcodeinc/ActiveDocumentation-webapp/wiki/User-Manual#2-installing-the-plugin).
+3. Open your Java project:
+- Open your desired java projects in the IDE (IntelliJ or VS Code).
+  - Make sure only ONE project is open in the IDE.
+  - If more projects are open, close all and re-open one project.
+- [Download `spmf.jar`](https://github.com/ourcodeinc/ActiveDocumentation-webapp/releases/download/v0.0.1/spmf.jar).
+  - This file is a library which is essential for the process of extracting design rules from the codebase.
+- Copy `spmf.jar` to the root directory of the project.
+  - Note: `spmf.jar` should be added for all java projects you wish to work on.
+
 ### Setting up the project
 1. Fork https://github.com/ourcodeinc/ActiveDocumentation-webapp repository (Refer to [this article](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) on how to fork a repository).
 1. Clone the forked project on your system.
