@@ -1,8 +1,8 @@
 # Redux State
 
-This app uses a central state managed by Redux. The Redux state is accessible in React components if the component is exported using:
+This app uses a central state managed by Redux. The Redux state is accessible in React components if the component is exported using `connect`. For example:
 ```javascript
-connect(mapStateToProps, mapDispatchToProps)(componentName)
+export default connect(mapStateToProps, mapDispatchToProps)(TableOfContents);
 ```
 
 ## Reading the State
@@ -64,7 +64,7 @@ The reducer function is implemented as a switch/case block over the type of acti
 
 One important rule is that the returned state should be a new object. Therefore, it should be created using `Object.assign({}, state, { * new values * })`.
 
-Another internal rule is that the Redux state has a property named `message`. This property should always be updated with one of the values defined in [`reduxStoreConstants.js`](https://github.com/ourcodeinc/ActiveDocumentation-webapp/blob/main/src/reduxStoreConstants.js#L6) under `reduxStoreMessages`.
+Another internal rule is that the Redux state has a property named `message`. This property should always be updated with one of the values defined in [`reduxStoreConstants.js`](https://github.com/ourcodeinc/ActiveDocumentation-webapp/blob/main/src/reduxStoreConstants.js#L6) under `reduxStoreMessages`. The reason is that in many cases, components update their states based on the `message` value.
 
 For example:
 ```javascript
