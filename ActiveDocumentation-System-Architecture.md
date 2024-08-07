@@ -1,5 +1,3 @@
-# ActiveDocumentation System Architecture
-
 The current system architecture of ActiveDocumentation is illustrated below. In the diagram:
 
 - Components that can read data from the Redux state are marked with red dots.
