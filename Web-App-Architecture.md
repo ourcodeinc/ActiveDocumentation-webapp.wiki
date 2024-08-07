@@ -57,14 +57,14 @@ This package contains files responsible for developing the Active LLM feature. T
 
 ## `miningRulesCore` Package
 
-This package contains files for the [Mining Design Rules](link) feature.
+This package contains files for the [Mining Design Rules](https://github.com/ourcodeinc/ActiveDocumentation-webapp/wiki/Mining-Design-Rules) feature.
 
 ## `ui` Package
 
 This package contains React components rendered in the UI.
 
 - **activeLLM**: Contains components related to the under-development feature, Active LLM.
-- **MiningRules**: Contains components related to the [Mining Design Rules](link) feature.
+- **MiningRules**: Contains components related to the [Mining Design Rules](https://github.com/ourcodeinc/ActiveDocumentation-webapp/wiki/Mining-Design-Rules) feature.
 - **RulePad**: Contains components related to the [Authoring Design Decisions (RulePad)](link) feature.
 - **headerBar.js**: The header component displaying the title of the open page or important messages.
 - **navBar.js**: Navigation bar component.
