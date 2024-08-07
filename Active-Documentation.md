@@ -1,5 +1,3 @@
-# ActiveDocumentation
-
 ActiveDocumentation is a two-component application, consisting of an IDE plugin and a web app. It communicates with the IDE Connector using WebSockets, currently operating on port [8887](https://github.com/ourcodeinc/ActiveDocumentation-webapp/blob/main/src/core/webSocketManager.js#L30).
 
 ## Components
