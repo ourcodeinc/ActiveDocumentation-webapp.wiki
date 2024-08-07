@@ -6,3 +6,17 @@
 
 
 <img width="549" alt="RulePad" src="https://github.com/user-attachments/assets/3e640bcc-9ef0-4bec-8d08-af18d36d4c94">
+
+
+## Modifying the grammar
+
+Active Documentation uses ANTLR 4.
+
+- The grammar is stored in [`rulePadGrammar.g4`](https://github.com/ourcodeinc/ActiveDocumentation-webapp/blob/main/rulePadGrammar.g4).
+- The generated code with ANTLR is created through gradle script.
+- The [`gradle.build`](https://github.com/ourcodeinc/ActiveDocumentation-webapp/blob/main/build.gradle) file is located in the root directory of the project.
+- Run 
+```bash
+gradle generateParser
+```
+- The generated files will be stored in `src/core/generated-parser`.
