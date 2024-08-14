@@ -1,5 +1,10 @@
 Thank you for your interest in contributing to our project! In our project, contributions are made through pull requests. You can refer to [this article](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork) on how to make a pull request.
 
+### Node.js Version Compatibility
+
+This codebase is compatible with Node.js **version 16**. To manage and switch between different Node.js versions without downgrading your system's Node version, it is recommended to use the [nvm](https://github.com/nvm-sh/nvm) (Node Version Manager) library.
+
+
 ### Setting up the environment
 
 1. Install srcML as instructed [here](https://github.com/ourcodeinc/ActiveDocumentation-webapp/wiki/User-Manual#1-installing-srcml)
