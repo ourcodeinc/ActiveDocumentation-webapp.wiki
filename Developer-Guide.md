@@ -36,6 +36,11 @@ This codebase is compatible with Node.js **version 16**. To manage and switch be
        ```sh
        npm run start-Windows
        ```
+5. To start the app, open Chrome and visit:
+  ```
+  http://localhost:9010/
+  ```
+
 ### Coding Style
 We employed ESLint to ensure that submitted code adheres to our coding standards. You can check if your code follows our coding style by running ESLint locally.
    - Run ESLint on your code:
