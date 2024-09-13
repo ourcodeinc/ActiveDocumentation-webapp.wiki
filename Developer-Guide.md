@@ -52,6 +52,9 @@ We employed ESLint to ensure that submitted code adheres to our coding standards
      npx eslint . --fix
      ```
 
+You can temporarily disable eslint on your local machine by adding `DISABLE_ESLINT_PLUGIN=true` to `.env` [file](https://github.com/ourcodeinc/ActiveDocumentation-webapp/blob/main/.env).
+But keep in mind that your PR is going to be checked against the same eslint rules.
+
 ### Code Quality and Best Practices
 
 - **Run ESLint**: Always run ESLint locally before submitting your PR to ensure your code adheres to our coding standards. Fix any linting errors.
